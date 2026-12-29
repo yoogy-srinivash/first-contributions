@@ -131,6 +131,7 @@ Hello Everyone
 -[Dev Pratap Singh] starting somewhere 
 -[Shaurya Pratap Singh] spiderman/batman
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
+-[Sumit Gupta](https://github.com/sumitgupta4854) - My first contribution..ehehehe
 -[Naing Lin Aung](https://github.com/naing-lin-aung317)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
 - [Dhairya](https://github.com) ….. my first contribution 
@@ -140,6 +141,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Pranjal](https://github.com/Pranjal685) my very first open source contribution
 - [Hemanth Yandra] (https://github.com/HemanthYandra)
 - [Pradeep Kumar Mandal](https://github.com/pradeepkr7583-hub) This is my First open source contribution.
+- [Vamsi Krishna](https://github.com/Vamsi-i7)
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
 - Adyasha satapathy (https://github.com/adyaaa111-bit)
 - [AbdelRahman Farouqa](https://github.com/avroks992)
@@ -827,6 +829,8 @@ kyle-xa
 - [Vansh Chaudhary](https://github.com/vanshchaudharyx) - This is my first open source contribution!
 -[Kritika Namdev](https://github.com/Kritika-Namdev) - This is my fist contribution and exited to learn more in open source contributions.
 -[Abhinav Gupta](https://github.com/ABHINAVX03) - This is my first contribution , i am from iiit vadodara doing MCA
+
+-[Charan Durga ](https://github.com/CreativeCD)- This is my first contribution, i'm really excited wht i'll do next in contribution...good luck to meee.....😁
 <img width="4032" height="1694" alt="image" src="https://github.com/user-attachments/assets/436e01a9-1d1f-4922-9784-3b6d6fe16928" />
 - [Sakith Wijesinghe](https://github.com/sakithw) This is my first open source contribution!
 - [Aisha Senkubuge] (https://github.com/AishaS992) This is my first open source contribution :)!
@@ -10630,7 +10634,7 @@ Ardhra
 - [Deepika Molugu](https://github.com/DeepikaMolugu) - My First Contribution
 - [Shriya Acharya](https://github.com/shriyaach05) - my first open source contribution !- [Tanvi](https://github.com)
 -[Palak](https://github.com/GrandDuchessPalak) - My first Contribution
-
+- [冼某](https://github.com/18277091027h-art)
 -[Srijeet Ghosh](https://github.com/srijeetghosh123)
 -[Aaryan Kumar](https://github.com/aaryankumar19) - My first step into the open-source community!
 - [Shraddha Shukla](https://github.com/Shraddha-builds)
