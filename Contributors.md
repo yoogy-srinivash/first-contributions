@@ -230,6 +230,7 @@ source ...
 - [Bhaumi Nadella] (https://github.com/Bhaumii)
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
+- [Yoogy Srinivash](https://github.com/yoogy-srinivash) - open source contribushhh 🤌
 - [Pratyush Mohapatra](https://github.com/pratyush2567)
 -[Saumya Singh](https://github.com/Saumya-Singh7) -Hello, Open Source world!
 -[laishuaijiao](https://github.com/laishuaijiao)-h
